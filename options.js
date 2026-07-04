@@ -11,7 +11,7 @@ function restoreOptions() {
 		document.querySelector("#rsslibuh").value = result.userHash || `Enter your "User Hash" here.`;
 	}
 	function setInstance(result) {
-		document.querySelector("#rsslibinstance").value = result.rssLibInstance || `Enter the RSS Librarian Instance URL here.`;
+		document.querySelector("#rsslibinstance").value = result.rssLibInstance || `https://www.rsslibrarian.ch/librarian.php`;
 	}
 	function onError(error) {
 		console.log(`Error: ${error}`);
