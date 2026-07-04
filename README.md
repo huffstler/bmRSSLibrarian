@@ -4,7 +4,7 @@ This extension "integrates" with [RSS-Librarian](https://www.rsslibrarian.ch/lib
 
 ## How to Use
 
-- Install the [extension](not uploaded to moz yet)
+- Install the [extension](https://addons.mozilla.org/en-US/firefox/addon/bookmark-to-rss-librarian/)
 - Follow set up steps from [RSS-Librarian](https://github.com/thefranke/rss-librarian/wiki#how-to-use)
 - Go to the extension settings page and add the random id that was generated to the first field
 - If you're using a self-hosted instance of RSS-Librarian, you can edit the second field to point to your own instance. This field defaults to `thefranke`'s own public instance which is usable for anyone
