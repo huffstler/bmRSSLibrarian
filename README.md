@@ -26,3 +26,7 @@ It's a service that receives a url, parses the page, and saves it to an RSS feed
 - It won't be killed by the OS app manager :)
 - Now I don't have to run Tasker, saving some battery in the process hopefully.
 - I get redundancy for the things I bookmark. They exist in both my Firefox Sync account as well as my RSS feed.
+
+----
+
+Thank you to [`thefranke`](https://github.com/thefranke) for creating RSS-Librarian. It's a great tool that I use every day!
